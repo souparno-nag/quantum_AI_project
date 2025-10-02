@@ -16,7 +16,7 @@ from sklearn.svm import SVC
 from sklearn.metrics import classification_report, confusion_matrix
 
 # For Quantum Components (Correct for qiskit v1.4.4 and qiskit-ml v0.8.4)
-from qiskit.primitives import StateFidelity
+# from qiskit.primitives import StateFidelity
 from qiskit.circuit.library import ZZFeatureMap
 from qiskit_machine_learning.kernels import FidelityQuantumKernel
 
@@ -29,7 +29,7 @@ print("All libraries imported successfully!")
 # --- 1. CONFIGURATION ---
 DATA_DIR = './data/classification/' 
 N_CLASSES = 10 
-N_SAMPLES_PER_CLASS = 50
+N_SAMPLES_PER_CLASS = 5
 IMG_SIZE = 32
 PCA_COMPONENTS = 8 
 
@@ -97,8 +97,8 @@ if __name__ == '__main__':
     # 4. QUANTUM KERNEL COMPUTATION
     print("Setting up Quantum Kernel...")
     feature_map = ZZFeatureMap(feature_dimension=PCA_COMPONENTS, reps=2, entanglement='linear')
-    fidelity = StateFidelity()
-    quantum_kernel = FidelityQuantumKernel(feature_map=feature_map, fidelity=fidelity)
+    # fidelity = StateFidelity()
+    quantum_kernel = FidelityQuantumKernel(feature_map=feature_map)
 
     print("Computing Quantum Kernel Matrix for training data... (This may take a while)")
     start_time = time.time()
