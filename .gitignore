@@ -2,3 +2,5 @@ quantum-env
 data
 ip102_subset_data_32x32.npy
 ip102_subset_labels.npy
+resnet18_features.npy
+feature_labels.npy
