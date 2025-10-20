@@ -28,8 +28,8 @@ print("All libraries imported successfully!")
 
 # --- 1. CONFIGURATION ---
 DATA_DIR = './data/classification/' 
-N_CLASSES = 10 
-N_SAMPLES_PER_CLASS = 5
+N_CLASSES = 3 
+N_SAMPLES_PER_CLASS = 50
 IMG_SIZE = 32
 PCA_COMPONENTS = 8 
 
